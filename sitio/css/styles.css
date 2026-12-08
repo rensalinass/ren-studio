@@ -251,6 +251,10 @@ input, textarea, button { font: inherit; }
   background-size: cover;
 }
 
+.project-vidaplena .project-figure {
+  background: linear-gradient(145deg, #506e5b, #283e34);
+}
+
 .project-figure > img {
   inline-size: 100%;
   block-size: auto;
